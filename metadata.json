@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Sort 3D Visualizer",
+  "description": "Um aplicativo interativo e tridimensional em português para aprender de forma visual e dinâmica o algoritmo de ordenação por bolha (Bubble Sort).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
